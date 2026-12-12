@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Позиционирование и z-index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">TechStore</span>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#promo">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Специальные предложения</h1>
+
+    <div class="cards-grid">
+      <div class="card">
+        <span class="badge">-30%</span>
+        <h3 class="card-title">Игровая мышь Pro</h3>
+        <p class="card-desc">Ультралегкий корпус, сенсор 26 000 DPI и беспроводное подключение без задержек.</p>
+        <div class="card-footer">
+          <span class="card-price">4 890 ₽</span>
+          <button class="card-btn">Купить</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">-30%</span>
+        <h3 class="card-title">Студийный микрофон</h3>
+        <p class="card-desc">Чистая запись голоса для стримов, подкастов и онлайн-созвонов.</p>
+        <div class="card-footer">
+          <span class="card-price">7 200 ₽</span>
+          <button class="card-btn">Купить</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-overlay">
+    <div class="modal-window">
+      <button class="modal-close" aria-label="Закрыть">×</button>
+      <h2 class="modal-title">Скидка 30% активирована</h2>
+      <p class="modal-text">Используйте промокод <strong>START30</strong> при оформлении заказа, чтобы получить дополнительную выгоду.</p>
+      <button class="modal-action">Перейти к покупкам</button>
+    </div>
+  </div>
+
+</body>
+</html>
